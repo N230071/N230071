@@ -1,0 +1,115 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #f4f6fa;
+    color: #333333;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #14213d;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    margin-left: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+/* Home Section */
+.home {
+    background-color: #e2eafc;
+    padding: 80px 30px;
+    text-align: center;
+}
+
+.intro h1 {
+    color: #14213d;
+    font-size: 45px;
+}
+
+.intro h3 {
+    color: #4361ee;
+}
+
+.intro p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Button */
+.btn {
+    background-color: #14213d;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Common Sections */
+section {
+    padding: 40px;
+    text-align: center;
+}
+
+section h2 {
+    color: #14213d;
+    font-size: 30px;
+}
+
+/* About Section */
+#about p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* Cards */
+.card {
+    background-color: white;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 550px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px lightgray;
+}
+
+.card h3 {
+    color: #4361ee;
+}
+
+/* Skills */
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill {
+    background-color: #14213d;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 8px;
+}
+
+/* Contact */
+#contact {
+    background-color: #e2eafc;
+}
+
+/* Footer */
+footer {
+    background-color: #14213d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
